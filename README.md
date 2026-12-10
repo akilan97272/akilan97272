@@ -414,14 +414,14 @@ repeat
 
 Performance:
 
-  speed.service       41.57 WPM
-  accuracy.service    86.82%
+  speed.service       39.97 WPM
+  accuracy.service    93.28%
   pb.service          58.38 WPM
 
 Statistics:
 
-  tests               1451
-  streak              3 days
+  tests               1494
+  streak              4 days
 
 Status:
   🟡 Training
