@@ -414,17 +414,17 @@ repeat
 
 Performance:
 
-  speed.service       56.78 WPM
-  accuracy.service    97.3%
+  speed.service       45.18 WPM
+  accuracy.service    91.27%
   pb.service          58.38 WPM
 
 Statistics:
 
-  tests               1548
-  streak              6 days
+  tests               1569
+  streak              8 days
 
 Status:
-  🟡 Training
+  🟢 Building momentum
 
 Warning:
   typing_speed.service is still under development.
