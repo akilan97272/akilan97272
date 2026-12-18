@@ -414,14 +414,14 @@ repeat
 
 Performance:
 
-  speed.service       46.78 WPM
-  accuracy.service    93.6%
+  speed.service       34.39 WPM
+  accuracy.service    89.11%
   pb.service          58.38 WPM
 
 Statistics:
 
-  tests               1582
-  streak              10 days
+  tests               1593
+  streak              11 days
 
 Status:
   🟢 Building momentum
